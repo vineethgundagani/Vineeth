@@ -7,8 +7,7 @@
 <h3 align="center">Hello, I'm Vineeth 👋</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pavan-kalyan-kudidala-250031257/">
-    <img src="https://img.shields.io/badge/- Pavan Kalyan -blue?style=flat-square&logo=Linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/- Vineeth -blue?style=flat-square&logo=Linkedin&logoColor=white" />
   </a>
   <a href="mailto:vineethgundagani@gmail.com">
     <img src="https://img.shields.io/badge/-Vineethgundagani@gmail.com-c14438?style=flat-square&logo=gmail&logoColor=red" />
